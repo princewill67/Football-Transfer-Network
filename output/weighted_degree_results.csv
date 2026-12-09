@@ -1,0 +1,133 @@
+club_id,club_name,country,league,weighted_in_degree,weighted_out_degree,weighted_degree
+273,Stade Rennais FC,France,Ligue 1,39,61,100
+607,Venezia FC,Italy,Serie A,19,10,29
+415,Toulouse,France,Ligue 1,4,12,16
+583,Paris SG,France,Ligue 1,48,60,108
+618,AS Saint-Étienne,France,Ligue 1,7,12,19
+150,Real Betis,Spain,Primera Division,35,29,64
+667,RC Strasbourg Alsace,France,Ligue 1,27,25,52
+762,Newcastle,England,Premier League,20,20,40
+1041,Olympique Lyon,France,Ligue 1,42,61,103
+631,Chelsea,England,Premier League,75,81,156
+3522,Spezia Calcio,Italy,Serie A,33,28,61
+130,Parma,Italy,Serie A,16,15,31
+738,Le Havre AC,France,Ligue 1,7,4,11
+12,AS Roma,Italy,Serie A,65,76,141
+985,Manchester United,England,Premier League,42,51,93
+410,Udinese Calcio,Italy,Serie A,33,27,60
+1108,Alavés,Spain,Primera Division,33,29,62
+1050,Villarreal,Spain,Primera Division,52,56,108
+39,1.FSV Mainz 05,Germany,1 Bundesliga,29,34,63
+80,VfL Bochum,Germany,1 Bundesliga,17,16,33
+23826,RB Leipzig,Germany,1 Bundesliga,37,47,84
+27,Bayern Munich,Germany,1 Bundesliga,34,45,79
+24,Eintracht Frankfurt,Germany,1 Bundesliga,37,44,81
+873,Crystal Palace,England,Premier League,25,20,45
+276,Hellas Verona,Italy,Serie A,65,72,137
+1132,Burnley FC,England,Premier League,13,7,20
+703,Nottm Forest,England,Premier League,38,24,62
+60,SC Freiburg,Germany,1 Bundesliga,17,21,38
+89,1.FC Union Berlin,Germany,1 Bundesliga,34,39,73
+252,Genoa CFC,Italy,Serie A,63,60,123
+533,TSG 1899 Hoffenheim,Germany,1 Bundesliga,26,31,57
+5,AC Milan,Italy,Serie A,57,63,120
+1038,UC Sampdoria,Italy,Serie A,43,46,89
+6195,SSC Napoli,Italy,Serie A,54,60,114
+11,Arsenal,England,Premier League,48,56,104
+148,Tottenham Hotspur,England,Premier League,50,45,95
+131,Barcelona,Spain,Primera Division,49,62,111
+989,Bournemouth,England,Premier League,18,18,36
+368,Sevilla FC,Spain,Primera Division,49,47,96
+281,Man City,England,Premier League,36,49,85
+366,Real Valladolid,Spain,Primera Division,29,22,51
+3,1.FC Köln,Germany,1 Bundesliga,18,16,34
+180,Southampton,England,Premier League,32,31,63
+931,Fulham,England,Premier League,35,22,57
+430,Fiorentina,Italy,Serie A,64,67,131
+969,Montpellier,France,Ligue 1,11,17,28
+331,CA Osasuna,Spain,Primera Division,20,15,35
+3709,Getafe CF,Spain,Primera Division,48,43,91
+1421,Stade Reims,France,Ligue 1,18,30,48
+15,Bayer 04 Leverkusen,Germany,1 Bundesliga,26,26,52
+86,Werder Bremen,Germany,1 Bundesliga,13,16,29
+1237,Brighton & Hove Albion,England,Premier League,21,38,59
+16,Borussia Dortmund,Germany,1 Bundesliga,32,34,66
+506,Juventus,Italy,Serie A,67,73,140
+33,FC Schalke 04,Germany,1 Bundesliga,22,19,41
+167,FC Augsburg,Germany,1 Bundesliga,35,23,58
+13,Atlético Madrid,Spain,Primera Division,52,49,101
+418,Real Madrid,Spain,Primera Division,35,47,82
+379,West Ham,England,Premier League,27,26,53
+1010,Watford FC,England,Premier League,9,3,12
+40,G. Bordeaux,France,Ligue 1,11,10,21
+681,Real Sociedad,Spain,Primera Division,29,36,65
+543,Wolverhampton Wanderers,England,Premier League,37,34,71
+417,OGC Nice,France,Ligue 1,44,46,90
+995,FC Nantes,France,Ligue 1,25,20,45
+18,Bor. M'gladbach,Germany,1 Bundesliga,18,14,32
+46,Inter Milan,Italy,Serie A,77,84,161
+4083,FC Crotone,Italy,Serie A,8,5,13
+800,Atalanta BC,Italy,Serie A,79,85,164
+1005,Lecce,Italy,Serie A,21,18,39
+29,Everton,England,Premier League,29,29,58
+1082,LOSC Lille,France,Ligue 1,20,28,48
+1025,Bologna,Italy,Serie A,26,30,56
+1420,Angers SCO,France,Ligue 1,14,17,31
+347,FC Metz,France,Ligue 1,7,5,12
+237,RCD Mallorca,Spain,Primera Division,29,24,53
+82,VfL Wolfsburg,Germany,1 Bundesliga,29,35,64
+367,Rayo Vallecano,Spain,Primera Division,13,14,27
+162,AS Monaco,France,Ligue 1,36,42,78
+714,Espanyol,Spain,Primera Division,23,13,36
+1049,Valencia,Spain,Primera Division,33,40,73
+1390,Cagliari Calcio,Italy,Serie A,47,34,81
+2919,AC Monza,Italy,Serie A,45,37,82
+940,Celta de Vigo,Spain,Primera Division,22,26,48
+1003,Leicester City,England,Premier League,22,14,36
+416,Torino,Italy,Serie A,56,57,113
+6574,Sassuolo,Italy,Serie A,51,45,96
+5358,SD Huesca,Spain,Primera Division,7,7,14
+380,US Salernitana 1919,Italy,Serie A,33,26,59
+398,Lazio,Italy,Serie A,54,41,95
+2687,Cádiz CF,Spain,Primera Division,24,15,39
+3911,Stade Brestois,France,Ligue 1,34,28,62
+405,Aston Villa,England,Premier League,42,38,80
+1148,Brentford,England,Premier League,15,12,27
+79,VfB Stuttgart,Germany,1 Bundesliga,30,34,64
+31,Liverpool FC,England,Premier League,20,23,43
+621,Athletic Bilbao,Spain,Primera Division,12,10,22
+749,FC Empoli,Italy,Serie A,46,48,94
+8970,Frosinone Calcio,Italy,Serie A,19,12,31
+16795,Granada CF,Spain,Primera Division,20,20,40
+44,Hertha BSC,Germany,1 Bundesliga,22,27,49
+2969,Dijon,France,Ligue 1,6,4,10
+244,Marseille,France,Ligue 1,60,68,128
+1531,Elche CF,Spain,Primera Division,16,13,29
+826,Lens,France,Ligue 1,23,20,43
+3302,UD Almería,Spain,Primera Division,15,9,24
+399,Leeds United,England,Premier League,18,13,31
+10,Arminia Bielefeld,Germany,1 Bundesliga,4,8,12
+1244,CD Leganés,Spain,Primera Division,10,5,15
+350,Sheffield United,England,Premier League,10,8,18
+984,West Brom,England,Premier League,7,5,12
+1533,SD Eibar,Spain,Primera Division,6,4,10
+3368,Levante UD,Spain,Primera Division,8,4,12
+2036,1.FC Heidenheim 1846,Germany,1 Bundesliga,6,4,10
+12321,Girona,Spain,Primera Division,25,20,45
+3524,Clermont Foot,France,Ligue 1,8,8,16
+1158,FC Lorient,France,Ligue 1,22,21,43
+1123,Norwich City,England,Premier League,5,4,9
+472,UD Las Palmas,Spain,Primera Division,9,9,18
+1095,ESTAC Troyes,France,Ligue 1,20,11,31
+290,AJ Auxerre,France,Ligue 1,12,5,17
+1031,Luton Town,England,Premier League,6,3,9
+1160,Nîmes Olympique,France,Ligue 1,2,3,5
+2239,US Cremonese,Italy,Serie A,11,11,22
+65,Greuther Fürth,Germany,1 Bundesliga,7,5,12
+105,Darmstadt 98,Germany,1 Bundesliga,7,3,10
+269,Holstein Kiel,Germany,1 Bundesliga,1,2,3
+1047,Como,Italy,Serie A,16,3,19
+1147,AC Ajaccio,France,Ligue 1,4,3,7
+35,FC St. Pauli,Germany,1 Bundesliga,5,3,8
+4171,Benevento Calcio,Italy,Serie A,7,0,7
+677,Ipswich Town,England,Premier League,7,0,7
