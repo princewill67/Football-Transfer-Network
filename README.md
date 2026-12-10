@@ -10,19 +10,29 @@ The objective is to identify highly connected clubs, examine transfer activity, 
 
 How are football clubs in Europe's top five leagues connected through player transfers between 2020 and 2024, and what structural patterns emerge from these relationships?
 
-## Dataset
+## Dataset and License
 
 The dataset was obtained from the Football Transfers Dataset (2005–2024), created by Tiago Cumetti and published on Zenodo.
 
 Dataset: https://zenodo.org/records/17921143
 
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The original dataset was filtered to include player transfers between clubs in Europe's top five leagues from 2020 to 2024. Transfer records were then aggregated into directed and weighted edges for network analysis.
+
 The analysis focuses on:
 
-- Premier League (England)
-- La Liga (Spain)
-- Bundesliga (Germany)
-- Serie A (Italy)
-- Ligue 1 (France)
+Premier League (England)
+
+La Liga (Spain)
+
+Bundesliga (Germany)
+
+Serie A (Italy)
+
+Ligue 1 (France)
+
+The original dataset is not included in this repository. Only processed data, analysis scripts, results and visualizations are provided.
 
 ## Network Overview
 
